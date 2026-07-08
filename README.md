@@ -1,6 +1,6 @@
-# Semantic Relevance Filter (SRF)
+# SRF-AI — Semantic Relevance Filter
 
-**AST-based context pruner for LLMs.** SRF sits between your prompt and the model. It reads your source files, builds a dependency graph, figures out which code your prompt actually touches, and rewrites everything else down to bare signatures — so you spend tokens on the code that matters, not on 50 lines of crypto you're not changing.
+**AST-based context pruner for AI / LLMs.** SRF sits between your prompt and the model. It reads your source files, builds a dependency graph, figures out which code your prompt actually touches, and rewrites everything else down to bare signatures — so you spend tokens on the code that matters, not on 50 lines of crypto you're not changing.
 
 No embeddings. No vector DB. No blind chunk-splitting that cuts functions in half. Pure structural analysis with real parsers, running locally in milliseconds.
 
@@ -124,7 +124,7 @@ srf -p "add idempotency to processPix" -f src/payment.ts > context.txt
 ## Programmatic use
 
 ```ts
-import { runSrf } from "semantic-relevance-filter";
+import { runSrf } from "srf-ai";
 
 const out = runSrf({
   prompt: "Change the Pix flow in PaymentGateway",

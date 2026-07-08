@@ -1,5 +1,5 @@
 {
-  "name": "semantic-relevance-filter",
+  "name": "srf-ai",
   "version": "0.1.0",
   "description": "AST-based context pruner for LLMs. Keeps signatures, empties irrelevant method bodies, exposes only the code impacted by your prompt.",
   "license": "MIT",
