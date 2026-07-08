@@ -1,0 +1,41 @@
+{
+  "name": "semantic-relevance-filter",
+  "version": "0.1.0",
+  "description": "AST-based context pruner for LLMs. Keeps signatures, empties irrelevant method bodies, exposes only the code impacted by your prompt.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "srf": "./dist/bin/srf.js"
+  },
+  "files": [
+    "dist",
+    "srf.config.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "srf": "tsx bin/srf.ts",
+    "dev": "tsx bin/srf.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "llm",
+    "context",
+    "ast",
+    "ts-morph",
+    "token-economy",
+    "prompt-engineering",
+    "pruning"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ts-morph": "^23.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}

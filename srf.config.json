@@ -1,0 +1,5 @@
+{
+  "targetLanguage": "typescript",
+  "maxContextTokens": 4000,
+  "ignorePatterns": ["**/node_modules/**", "**/dist/**", "**/*.test.ts"]
+}
